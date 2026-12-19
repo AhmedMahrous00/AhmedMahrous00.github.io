@@ -3,110 +3,90 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Count 2 /Kids [3 0 R 4 0 R] >>
+<< /Type /Pages /Count 1 /Kids [3 0 R] >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.2756 841.8898] /Resources << /Font << /FR 5 0 R /FB 6 0 R /FI 7 0 R >> >> /Contents 8 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.2756 841.8898] /Resources << /Font << /FR 4 0 R /FB 5 0 R /FI 6 0 R >> >> /Contents 7 0 R >>
 endobj
 4 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.2756 841.8898] /Resources << /Font << /FR 5 0 R /FB 6 0 R /FI 7 0 R >> >> /Contents 9 0 R >>
-endobj
-5 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
 endobj
-6 0 obj
+5 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
 endobj
-7 0 obj
+6 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Times-Italic /Encoding /WinAnsiEncoding >>
 endobj
+7 0 obj
+<< /Length 3978 >>
+stream
+0 g 0 G 0.6 w 34 746 m 561 746 l S
+BT /FB 23 Tf 1 0 0 1 34 800 Tm (Ahmed Mahrous) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 34 775 Tm (Ph.D. candidate in Computer Science \267 KAUST) Tj ET
+BT /FR 10.7 Tf 1 0 0 1 34 759 Tm (ahmed.mahrous@kaust.edu.sa \267 amahrous.com \267 ORCID: 0000-0003-4694-5336) Tj ET
+BT /FB 13.5 Tf 1 0 0 1 34 733 Tm (Research interests) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 34 714 Tm (Machine learning; economics; decentralized finance.) Tj ET
+BT /FB 13.5 Tf 1 0 0 1 34 687 Tm (Education) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 35 668 Tm (\225) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 46 668 Tm (Ph.D. candidate in Computer Science, KAUST. GPA: 3.89/4.00. Advisor: Roberto Di Pietro.) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 46 649 Tm (Thesis: Learning and Strategic Behavior in Decentralized Financial Systems.) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 35 630 Tm (\225) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 46 630 Tm (M.Sc. in Finance, Qatar University, 2023. GPA: 4.00/4.00.) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 35 611 Tm (\225) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 46 611 Tm (B.Sc. in Business, with a focus on Finance and Information Systems. GPA: 3.93/4.00.) Tj ET
+BT /FB 13.5 Tf 1 0 0 1 34 584 Tm (Selected publications and accepted papers) Tj ET
+BT /FR 10 Tf 1 0 0 1 34 565 Tm (Full publication list \(11 papers\): amahrous.com/#research) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 35 549 Tm (1.) Tj ET
+BT /FB 12.5 Tf 1 0 0 1 48 549 Tm (The reflexivity threshold: A phase transition for multi-agent performative prediction) Tj ET
+BT /FI 12.5 Tf 1 0 0 1 48 530 Tm (NeurIPS 2026) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 35 511 Tm (2.) Tj ET
+BT /FB 12.5 Tf 1 0 0 1 48 511 Tm (FinMoji: A framework for emoji-driven sentiment analysis in financial social media) Tj ET
+BT /FI 12.5 Tf 1 0 0 1 48 492 Tm (ACM Transactions on the Web, 2026) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 35 473 Tm (3.) Tj ET
+BT /FB 12.5 Tf 1 0 0 1 48 473 Tm (What prediction-market contracts reveal at launch: Trading volume and dispute risk) Tj ET
+BT /FI 12.5 Tf 1 0 0 1 48 454 Tm (ICAIF 2026 \267 Oral) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 35 435 Tm (4.) Tj ET
+BT /FB 12.5 Tf 1 0 0 1 48 435 Tm (Stablecoins: Fundamentals, emerging issues, and open challenges) Tj ET
+BT /FI 12.5 Tf 1 0 0 1 48 416 Tm (International Review of Economics & Finance, 2026) Tj ET
+BT /FB 13.5 Tf 1 0 0 1 34 389 Tm (Additional publication venues) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 34 370 Tm (Findings of ACL \(2026\) \267 ICAIF \(2025; oral\) \267 IEEE ICBC \(2025, 2026\) \267 Finance Research Letters) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 34 351 Tm (\(2024\) \267 BCCA \(2025\) \267 IEEE IDSTA \(2023; Best Student Paper Award\).) Tj ET
+BT /FB 13.5 Tf 1 0 0 1 34 324 Tm (Awards and scholarships) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 35 305 Tm (\225) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 46 305 Tm (Best Student Paper Award, IEEE IDSTA.) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 35 286 Tm (\225) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 46 286 Tm (CEMSE Dean\222s List, KAUST.) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 35 267 Tm (\225) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 46 267 Tm (KAUST Fellowship, fully funded doctoral fellowship.) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 35 248 Tm (\225) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 46 248 Tm (Graduate Student Research Award \(GSRA\), Qatar National Research Fund, full master\222s scholarship.) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 35 229 Tm (\225) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 46 229 Tm (Order of Excellence Award, Qatar University\222s highest undergraduate academic honor.) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 35 210 Tm (\225) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 46 210 Tm (Full Undergraduate Scholarship.) Tj ET
+BT /FB 13.5 Tf 1 0 0 1 34 183 Tm (Teaching and service) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 34 164 Tm (Teaching assistant for Introduction to Cybersecurity and Introduction to Cryptography, M.Eng. program,) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 34 145 Tm (KAUST.) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 34 126 Tm (Conference reviewer: ICAIF, NeurIPS, and ICBC.) Tj ET
+BT /FR 12.5 Tf 1 0 0 1 34 107 Tm (Journal reviewer: Financial Innovation; Blockchain: Research and Applications; Computer Networks.) Tj ET
+endstream
+endobj
 8 0 obj
-<< /Length 4167 >>
-stream
-0 g 0 G 0.8 w 27.85 725.15 m 567.42 725.15 l S
-BT /FB 26.95 Tf 1 0 0 1 27.85 779.34 Tm (Ahmed Mahrous) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 27.85 757.95 Tm (Ph.D. candidate in Computer Science \267 KAUST) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 27.85 738.04 Tm (ahmed.mahrous@kaust.edu.sa \267 amahrous.com \267 ORCID: 0000-0003-4694-5336) Tj ET
-BT /FB 14.65 Tf 1 0 0 1 27.85 699.96 Tm (Research interests) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 27.85 678.57 Tm (Machine learning; economics; decentralized finance.) Tj ET
-BT /FB 14.65 Tf 1 0 0 1 27.85 649.87 Tm (Education) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 45.43 628.48 Tm (Ph.D. candidate in Computer Science, KAUST. GPA: 3.89/4.00. Advisor: Roberto Di Pietro.) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 45.43 610.91 Tm (Thesis: ) Tj ET
-BT /FI 14.06 Tf 1 0 0 1 89.56 610.91 Tm (Learning and Strategic Behavior in Decentralized Financial Systems.) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 45.43 590.99 Tm (M.Sc. in Finance, Qatar University, 2023. GPA: 4.00/4.00.) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 45.43 571.07 Tm (B.Sc. in Business, with a focus on Finance and Information Systems. GPA: 3.93/4.00.) Tj ET
-BT /FB 14.65 Tf 1 0 0 1 27.85 542.36 Tm (Selected publications and accepted papers) Tj ET
-BT /FR 10.55 Tf 1 0 0 1 27.85 524.49 Tm (Full publication list \(11 papers\): amahrous.com/#research) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 38.4 501.94 Tm (1.) Tj ET
-BT /FB 14.06 Tf 1 0 0 1 55.98 501.94 Tm (The reflexivity threshold: A phase transition for multi-agent performative prediction) Tj ET
-BT /FI 14.06 Tf 1 0 0 1 55.98 484.36 Tm (NeurIPS 2026) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 38.4 460.93 Tm (2.) Tj ET
-BT /FB 14.06 Tf 1 0 0 1 55.98 460.93 Tm (FinMoji: A framework for emoji-driven sentiment analysis in financial social media) Tj ET
-BT /FI 14.06 Tf 1 0 0 1 55.98 443.35 Tm (ACM Transactions on the Web, 2026) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 38.4 419.92 Tm (3.) Tj ET
-BT /FB 14.06 Tf 1 0 0 1 55.98 419.92 Tm (What prediction-market contracts reveal at launch: Trading volume and dispute risk) Tj ET
-BT /FI 14.06 Tf 1 0 0 1 55.98 402.34 Tm (ICAIF 2026 \267 Oral) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 38.4 378.91 Tm (4.) Tj ET
-BT /FB 14.06 Tf 1 0 0 1 55.98 378.91 Tm (Stablecoins: Fundamentals, emerging issues, and open challenges) Tj ET
-BT /FI 14.06 Tf 1 0 0 1 55.98 361.33 Tm (International Review of Economics & Finance, 2026) Tj ET
-BT /FB 14.65 Tf 1 0 0 1 27.85 332.92 Tm (Additional publication venues) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 27.85 311.24 Tm (Findings of ACL \(2026\) \267 ICAIF \(2025; oral\) \267 IEEE ICBC \(2025, 2026\) \267 Finance Research) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 27.85 293.67 Tm (Letters \(2024\) \267 BCCA \(2025\) \267 IEEE IDSTA \(2023; Best Student Paper Award\).) Tj ET
-BT /FB 14.65 Tf 1 0 0 1 27.85 265.26 Tm (Awards and scholarships) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 45.43 243.58 Tm (Best Student Paper Award, IEEE IDSTA.) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 45.43 223.66 Tm (CEMSE Dean\222s List, KAUST.) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 45.43 203.74 Tm (KAUST Fellowship, fully funded doctoral fellowship.) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 45.43 183.82 Tm (Graduate Student Research Award \(GSRA\), Qatar National Research Fund, full master\222s) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 45.43 166.25 Tm (scholarship.) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 45.43 146.33 Tm (Order of Excellence Award, Qatar University\222s highest undergraduate academic honor.) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 45.43 126.41 Tm (Full Undergraduate Scholarship.) Tj ET
-BT /FB 14.65 Tf 1 0 0 1 27.85 98 Tm (Teaching and service) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 27.85 76.61 Tm (Teaching assistant for Introduction to Cybersecurity and Introduction to Cryptography, M.Eng.) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 27.85 59.04 Tm (program, KAUST.) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 29.9 628.48 Tm (\225) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 29.9 590.99 Tm (\225) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 29.9 571.07 Tm (\225) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 29.9 243.58 Tm (\225) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 29.9 223.66 Tm (\225) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 29.9 203.74 Tm (\225) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 29.9 183.82 Tm (\225) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 29.9 146.33 Tm (\225) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 29.9 126.41 Tm (\225) Tj ET
-endstream
-endobj
-9 0 obj
-<< /Length 586 >>
-stream
-0 g
-BT /FR 14.06 Tf 1 0 0 1 27.85 788.13 Tm (Conference reviewer: ICAIF, NeurIPS, and ICBC.) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 27.85 768.5 Tm (Journal reviewer: ) Tj ET
-BT /FI 14.06 Tf 1 0 0 1 129.36 768.5 Tm (Financial Innovation) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 248.46 768.5 Tm (; ) Tj ET
-BT /FI 14.06 Tf 1 0 0 1 255.88 768.5 Tm (Blockchain: Research and Applications) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 478.31 768.5 Tm (; ) Tj ET
-BT /FI 14.06 Tf 1 0 0 1 485.74 768.5 Tm (Computer) Tj ET
-BT /FI 14.06 Tf 1 0 0 1 27.85 750.92 Tm (Networks) Tj ET
-BT /FR 14.06 Tf 1 0 0 1 80.97 750.92 Tm (.) Tj ET
-endstream
-endobj
-10 0 obj
 << /Title (Ahmed Mahrous | CV) /Author (Ahmed Mahrous) >>
 endobj
 xref
-0 11
+0 9
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000121 00000 n 
-0000000277 00000 n 
-0000000433 00000 n 
-0000000532 00000 n 
-0000000630 00000 n 
-0000000730 00000 n 
-0000004948 00000 n 
-0000005584 00000 n 
+0000000115 00000 n 
+0000000271 00000 n 
+0000000370 00000 n 
+0000000468 00000 n 
+0000000568 00000 n 
+0000004597 00000 n 
 trailer
-<< /Size 11 /Root 1 0 R /Info 10 0 R >>
+<< /Size 9 /Root 1 0 R /Info 8 0 R >>
 startxref
-5658
+4670
 %%EOF
