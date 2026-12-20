@@ -14,7 +14,7 @@ I work on artificial intelligence and decentralized finance. I study how learnin
 
 I am a Ph.D. candidate in Computer Science at KAUST, advised by [Roberto Di Pietro](https://cemse.kaust.edu.sa/profiles/roberto-di-pietro). My research combines mathematical modeling, empirical analysis, and machine learning, with work on AI methodology as well as applications to stablecoins, prediction markets, financial manipulation detection, and investor sentiment.
 
-\[[CV](https://amahrous.com/cv.html)\] \[[Google Scholar](https://scholar.google.com/citations?user=kOy2h6EAAAAJ&hl=en)\] \[[ORCID](https://orcid.org/0000-0003-4694-5336)\] \[[Research group](https://cri-lab.net)\] \[[GitHub](https://github.com/AhmedMahrous00)\]
+\[[CV](https://amahrous.com/cv.html)\] \[[Google Scholar](https://scholar.google.com/citations?user=kOy2h6EAAAAJ&hl=en)\] \[[ORCID](https://orcid.org/0000-0003-4694-5336)\] \[[Research group](https://cri-lab.net)\] \[[GitHub](https://github.com/AhmedMahrous00)\] \[[LinkedIn](https://sa.linkedin.com/in/ahmed-amr-mahrous)\]
 
 ## Research
 
