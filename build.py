@@ -90,32 +90,36 @@ education='''<h2 id="education">Education</h2><ul><li>Ph.D. candidate in Compute
 homepage_education=education.replace('M.Sc. in Finance, Qatar University, 2023.', 'M.Sc. in Finance, 2023.')
 education=education.replace('Ph.D. candidate in Computer Science, KAUST.', 'Ph.D. candidate in Computer Science, KAUST. GPA: 3.89/4.00.').replace('M.Sc. in Finance, Qatar University, 2023.', 'M.Sc. in Finance, Qatar University, 2023. GPA: 4.00/4.00.').replace('B.Sc. in Business, with a focus on Finance and Information Systems.', 'B.Sc. in Business, with a focus on Finance and Information Systems. GPA: 3.93/4.00.')
 awards='<h2 id="awards">Awards and scholarships</h2><ul><li>Best Student Paper Award, IEEE IDSTA.</li><li>CEMSE Dean’s List, KAUST.</li><li>KAUST Fellowship, fully funded doctoral fellowship.</li><li>Graduate Student Research Award (GSRA), Qatar National Research Fund, full master’s scholarship.</li><li>Order of Excellence Award, Qatar University’s highest undergraduate academic honor.</li><li>Full Undergraduate Scholarship.</li></ul>'
-teaching='''<h2 id="teaching">Teaching and service</h2><p>Teaching assistant for Introduction to Cybersecurity and Introduction to Cryptography, M.Eng. program, KAUST.</p><p>Conference reviewer: ICAIF, NeurIPS, and ICBC.</p><p>Journal reviewer: <em>Financial Innovation</em>; <em>Blockchain: Research and Applications</em>; <em>Computer Networks</em>.</p>'''
+teaching='''<h2 id="teaching">Teaching and service</h2><p>Teaching assistant for Introduction to Cybersecurity and Introduction to Cryptography, M.Eng. program, KAUST.</p><p>Conference reviewer: ACM ICAIF, NeurIPS, and ICBC.</p><p>Journal reviewer: <em>Financial Innovation</em>; <em>Blockchain: Research and Applications</em>; <em>Computer Networks</em>.</p>'''
 footer='<footer>Last updated: October 2026.</footer>'
 (root/'docs/index.html').write_text(page('Ahmed Mahrous | Academic Homepage',intro+'<main><h2 id="research">Research</h2><p>Selected publications and accepted papers.</p>'+entries+metrics_note+homepage_education+awards+teaching+'</main>'+footer))
-cv='<p><a href="./">← Homepage</a></p><h1>Ahmed Mahrous</h1><p>Ph.D. candidate in Computer Science, KAUST<br><a href="mailto:ahmed.mahrous@kaust.edu.sa">ahmed.mahrous@kaust.edu.sa</a> · <a href="https://orcid.org/0000-0003-4694-5336">ORCID</a></p><p class="print-button"><a href="/cv.pdf" download="Ahmed_Mahrous_CV.pdf" type="application/pdf">Download CV (PDF)</a></p><h2>Research interests</h2><p>machine learning; economics; decentralized finance.</p>'+education+awards+'<h2>Selected publications and accepted papers</h2><ol>'
+skills='''<section><h2>Skills</h2><p><strong>Technical skills:</strong> Python; PyTorch; TensorFlow; scikit-learn; Hugging Face; pandas; NumPy; SciPy; SLURM; high-performance computing (HPC) GPU clusters; distributed and multi-GPU training.</p><p><strong>Research methods:</strong> Transformer training and fine-tuning; NLP and sentiment analysis; multi-agent learning and simulation; synthetic data and generative models; predictive modeling; experimental design and model evaluation.</p><p><strong>Applications:</strong> Financial markets, prediction markets, market-manipulation detection, and decentralized finance.</p></section>'''
+cv='<p><a href="./">← Homepage</a></p><h1>Ahmed Mahrous</h1><p>Ph.D. candidate in Computer Science, KAUST<br><a href="mailto:ahmed.mahrous@kaust.edu.sa">ahmed.mahrous@kaust.edu.sa</a> · <a href="https://orcid.org/0000-0003-4694-5336">ORCID</a></p><p class="print-button"><a href="/cv.pdf" download="Ahmed_Mahrous_CV.pdf" type="application/pdf">Download CV (PDF)</a></p><h2>Research interests</h2><p>machine learning; economics; decentralized finance.</p>'+skills+education+awards+'<h2>Selected publications and accepted papers</h2><ol>'
 for p in papers:cv+='<li>'+author_html(p['authors'])+'. <a href="'+e(p.get('pdf') or ('papers/'+p['slug']+'/'))+'">'+e(p['title'])+'</a>. <em>'+e(p['venue'])+'</em>, '+p['year']+'.'+indicators_html(p)+paper_links(p)+'</li>'
 cv+='</ol>'+metrics_note+teaching+footer
+cv=cv.replace(' (ICAIF ', ' (ACM ICAIF ').replace(' (BCCA ', ' (IEEE BCCA ')
+cv=cv.replace('ORCID</a></p><p class="print-button">', 'ORCID</a> · <a href="https://www.linkedin.com/in/ahmed-amr-mahrous">LinkedIn</a></p><p class="print-button">')
 # The compact print view uses the same publication and profile sources as the full CV.
 cv_venues={
  'reflexivity-threshold':'NeurIPS 2026',
  'stablecoins':'International Review of Economics & Finance, 2026',
  'finmoji':'ACM Transactions on the Web, 2026',
  'cross-cultural-emojis':'Findings of ACL 2026',
- 'prediction-market-launch':'ICAIF 2026 · Oral',
+ 'prediction-market-launch':'ACM ICAIF 2026 · Oral',
  'pumpsense':'IEEE ICBC 2026',
- 'tstr-financial-fraud':'ICAIF 2025 · Oral',
+ 'tstr-financial-fraud':'ACM ICAIF 2025 · Oral',
  'stablecoin-sok':'IEEE ICBC 2025',
- 'nft-aesthetics':'BCCA 2025',
+ 'nft-aesthetics':'IEEE BCCA 2025',
  'pump-and-dump':'Finance Research Letters, 2024',
  'financial-microblog-emojis':'IEEE IDSTA 2023 · Best Student Paper Award',
 }
 cv_selected_slugs=['reflexivity-threshold','finmoji','prediction-market-launch','stablecoins']
 cv_selected=[next(p for p in papers if p['slug']==slug) for slug in cv_selected_slugs]
 cv_publications=''.join('<li><span class="cv-number">'+str(number)+'.</span><a href="'+e(p.get('pdf') or ('papers/'+p['slug']+'/'))+'">'+e(p['title'])+'</a><span class="cv-venue">'+e(cv_venues[p['slug']])+'</span></li>' for number,p in enumerate(cv_selected,1))
-cv_additional='<section><h2>Additional publication venues</h2><p>Findings of ACL (2026) · ICAIF (2025; oral) · IEEE ICBC (2025, 2026) · Finance Research Letters (2024) · BCCA (2025) · IEEE IDSTA (2023; Best Student Paper Award).</p></section>'
+cv_additional='<section><h2>Additional publication venues</h2><p>Findings of ACL (2026) · ACM ICAIF (2025; oral) · IEEE ICBC (2025, 2026) · Finance Research Letters (2024) · IEEE BCCA (2025) · IEEE IDSTA (2023; Best Student Paper Award).</p></section>'
 cv_print='''<main class="cv-print"><header class="cv-header"><h1>Ahmed Mahrous</h1><p>Ph.D. candidate in Computer Science · KAUST</p><p><a href="mailto:ahmed.mahrous@kaust.edu.sa">ahmed.mahrous@kaust.edu.sa</a> · <a href="https://amahrous.com">amahrous.com</a> · <a href="https://orcid.org/0000-0003-4694-5336">ORCID: 0000-0003-4694-5336</a></p></header><section><h2>Research interests</h2><p>Machine learning; economics; decentralized finance.</p></section>'''
-cv_print+='<section>'+education+'</section><section><h2>Selected publications and accepted papers</h2><p class="cv-publications-note">Full publication list ('+str(len(papers))+' papers): <a href="https://amahrous.com/#research">amahrous.com/#research</a></p><ol role="list">'+cv_publications+'</ol></section>'+cv_additional+'<section>'+awards+'</section><section>'+teaching+'</section></main>'
+cv_print+=skills+'<section>'+education+'</section><section><h2>Selected publications and accepted papers</h2><p class="cv-publications-note">Full publication list ('+str(len(papers))+' papers): <a href="https://amahrous.com/#research">amahrous.com/#research</a></p><ol role="list">'+cv_publications+'</ol></section>'+cv_additional+'<section>'+awards+'</section><section>'+teaching+'</section></main>'
+cv_print=cv_print.replace('ORCID: 0000-0003-4694-5336</a></p></header>', 'ORCID: 0000-0003-4694-5336</a> · <a href="https://www.linkedin.com/in/ahmed-amr-mahrous">LinkedIn</a></p></header>')
 cv_print=re.sub(r' id="[^"]+"', '', cv_print)
 cv_doc=page('Ahmed Mahrous | CV','<div class="cv-screen">'+cv+'</div>'+cv_print)
 cv_doc=cv_doc.replace('<body>', '<body class="cv-page">').replace('</head>', '<link rel="stylesheet" href="cv.css"></head>')

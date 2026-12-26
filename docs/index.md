@@ -178,7 +178,7 @@ Sources: [ICORE](https://portal.core.edu.au/conf-ranks/) · [ABDC](https://abdc.
 
 Teaching assistant for Introduction to Cybersecurity and Introduction to Cryptography, M.Eng. program, KAUST.
 
-Conference reviewer: ICAIF, NeurIPS, and ICBC.
+Conference reviewer: ACM ICAIF, NeurIPS, and ICBC.
 
 Journal reviewer: *Financial Innovation*; *Blockchain: Research and Applications*; *Computer Networks*.
 
